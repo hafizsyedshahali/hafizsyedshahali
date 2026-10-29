@@ -1,12 +1,12 @@
 ### Hi there, I'm Hafiz Syed Shah Ali 👋
 
-I'm a **Software Engineer** with a professional focus on **AI Automation** and **Data Engineering**, and hands-on Junior-level experience in **Machine Learning** through university coursework and self-directed projects. My goal is to build robust, production-grade systems that handle complex logic and deliver tangible results.
+**AI Engineer · SOC Engineering & Security Automation.** I work professionally in **AI Automation** and **Data Engineering**, with hands-on experience in **Machine Learning** through university coursework and self-directed projects. I build production-grade systems that handle complex logic and deliver tangible results.
 
 ## What I Do
 
 *   **Software Development:** Full-stack app and web development — Flutter, FastAPI, and Firebase.
 *   **AI Automation:** Building data-driven n8n workflows and LLM-based agents (OpenAI, Claude, Gemini) that do more than move data — they process, analyze, and act on it.
-*   **Data Engineering:** Architecting multi-layer data pipelines in Databricks and using Python (Pandas, NumPy) to clean, transform, and extract insights from business data.
+*   **Data Engineering:** Building multi-layer data pipelines in Databricks and using Python (Pandas, NumPy) to clean, transform, and extract insights from business data.
 *   **Business Intelligence:** Building Power BI dashboards with complex DAX and Power Query logic.
 *   **Machine Learning:** Applied ML experience through predictive modeling, university coursework, and personal projects.
 
