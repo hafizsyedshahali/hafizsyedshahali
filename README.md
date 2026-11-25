@@ -1,6 +1,12 @@
 ### Hi there, I'm Hafiz Syed Shah Ali 👋
 
-**AI Engineer · SOC Engineering & Security Automation.** I work professionally in **AI Automation** and **Data Engineering**, with hands-on experience in **Machine Learning** through university coursework and self-directed projects. I build production-grade systems that handle complex logic and deliver tangible results.
+**AI Engineer · SOC Analyst · Security Automation.** I work professionally in **AI Automation** and **Data Engineering**, with hands-on experience in **Machine Learning** through university coursework and self-directed projects.
+
+## Security
+
+*   **[Suspicious Login Detection](https://github.com/hafizsyedshahali/n8n-workflows-portfolio/tree/main/workflows/security/suspicious-login-detection):** an n8n workflow that enriches each login, sets a HIGH, MEDIUM or LOW severity and alerts in Slack.
+*   **[Security journal](https://blog.shahali.dev/):** regular technical posts on networking, endpoint and network defense, cloud security, threat management and SOC work.
+*   **[How shahali.dev is secured](https://www.shahali.dev/security):** security headers, a secure development pipeline, an AI assistant mapped to the OWASP LLM Top 10, and privacy by design.
 
 ## What I Do
 
