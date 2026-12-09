@@ -2,7 +2,7 @@
 
 **AI Engineer · SOC Analyst · Security Automation**
 
-Cybersecurity Analyst Intern at YAP, a digital banking and payments app (remote internship): monitoring and triaging security alerts with Splunk and Wazuh (SIEM). AI Engineer from Lahore, Pakistan, building secured LLM assistants and n8n automation.
+SOC Analyst at UnderDefense, an MDR and SOC services provider (part-time, remote): alert triage and investigation of security incidents in a 24/7 managed detection and response service. AI Engineer from Lahore, Pakistan, building secured LLM assistants and n8n automation.
 
 Before that: AI Automation and Data Intelligence Engineer at Electric Future, Agentic AI Developer at Arsena Development, and AI and Data Automation Engineer at PITB. Freelance on Upwork: 10+ projects, 100% Job Success.
 
